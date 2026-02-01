@@ -26,3 +26,6 @@ A simple and responsive Todo Application built using React and Vite.
 
 3. Start application  
         npm run dev
+
+## 🌐 Live Demo
+   todo-app-sandy-one.vercel.app
